@@ -1,0 +1,36 @@
+{
+  "name": "larek",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Игра про магазин: от ларька до торговой сети, с настоящим учётом",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "vite build && tsx server/index.ts",
+    "dev": "tsx watch server/index.ts & vite",
+    "build": "vite build",
+    "build:demo": "vite build --mode demo",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "^6.0.0",
+    "@fontsource/pt-mono": "^6.0.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sql.js": "^1.17.0",
+    "tsx": "^4.23.16",
+    "vite": "^8.4.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/sql.js": "^1.16.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
